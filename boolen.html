@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("hello");
+
+
+        console.log(5>3);
+         //it show returne true in console -->
+
+
+
+        console.log (5=="5.00");
+          //in ==opreter nnt chek veriable type it only cheke the value   -->
+
+
+    console.log(5==="5.0");
+        // it return flase becuse tripal equal also chek veriable type -->
+
+if(true)
+{
+    console.log('5 is greater');
+}
+
+
+else(false)
+{
+    console.log('is not greater');
+}
+
+
+
+if(30 >= 18)
+  {
+    console.log('you are eligible to derive')
+  }
+  else
+  {
+    conosle.log('you need to be above 17 to derive a car')
+  }
+
+   const age =18;
+
+if(age >= 16)
+  {
+    console.log('you are eligible to derive')
+  }
+  else if(age >=14)
+  {
+   console.log('you need to learnig')
+  }
+  else
+  {
+    console.log('you can not drive')
+  }
+
+//&& opreter
+//AND opreters both condtion will  be true then ite result true 
+
+  console.log(true && true); //true
+
+  console.log(0.2>= 0 &&   0.2<1/3); //true
+
+  console.log(2%2==0  &&  3%2==0); // flase
+ 
+  //AND opreter dinoted by && 
+
+  //OR || opreter it need atlest on condition is true is noteted by ||
+  console.log(true || false );// true 
+
+   console.log(2%2==0  || 3%2==0); // true
+    
+   console.log(false || false) //false
+   
+   console.log(1>=5 || 8<=5) //false
+   
+   // not ! opreter convert the opreter !  it flip opreter value
+   
+   console.log(!false)
+
+
+   //truthy and falsy 
+
+
+  // 0 nan these type of value are falsy
+   
+if(0)
+{
+console.log('truthy')
+}
+
+const carQuantity =5
+if(carQuantity)
+console.log('cart have iteam')
+
+
+
+console.log(!0)
+
+console.log('text'  / 5)
+
+
+
+let variable1;
+console.log(variable1);
+// variable 1 is undefined
+
+// ternery operator
+
+const result  = 'text'/2 ? 'truthy' : 'falsy'
+console.log(result)
+
+//? → asks a question
+//: → separates the two possible answers
+
+// first value is like condition if its true it will run else the false part
+// its same as the if else condition
+
+const result1  = 0 ? 'truthy' : 'falsy'
+console.log(result1)
+
+
+ 0 && console.log('hello ji')
+// its a guard operator because its garding the 2nd statement of it 
+
+const message = 5 && 'hello';
+console.log(message)
+
+// this time it will run the whole code 
+
+
+
+const currency  =  'EUR' ||  'USD';
+console.log(currency)
+
+const currency2  =  undefined ||  'USD';
+console.log(currency2)
+
+    </script>
+</body>
+</html>
