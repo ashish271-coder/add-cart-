@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .choices{
+        margin: 50px;
+        gap: 50px;
+     display: flex;
+     justify-content: center;
+    
+    }
+    
+    img{
+        height: 150px;
+        width: 150px;
+    
+    }
+    img:hover{
+        cursor: pointer;
+      
+    }
+    .score-board{
+        align-items: center;
+            gap: 50px;
+            justify-content: center;
+            display: flex;
+               text-align: center;
+    }
+    .score{
+        font-size: 25px;
+    }
+    .massage-contener{
+        margin-top: 30px;
+        font-size: 26px;
+        display: flex;
+        justify-content: center;
+    }
+ #msg{
+    padding: 8px;
+    background-color: rgb(1, 160, 1);
+    border-radius: 20px;
+ }
+
+</style>
+
+<body>
+    
+  <center><h1>ROCK PAPER SCISSORS</h1></center> 
+  <div class="choices">
+    <div class="choice" id="rock">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi25UXQIVrYs9_ASUI2hxf9b9gY1Aneicg_Q&s">
+    </div>
+    
+    <div class="choice"  id="paper">
+        <img src="https://sihoonathan.github.io/rock-paper-scissors/assets/img/paper2.png">
+    </div>
+    <div class="choice" id="scissor">
+        <img src="https://i.pinimg.com/474x/67/eb/fd/67ebfd32e898b4ec3ae4e59ae33832c8.jpg">
+    </div>
+  </div> 
+  <div class="score-board">
+    <div class="user-score">
+        <p>user</p>
+        <p id="user-score">0</p>
+    </div>
+    <div class="comp-score"><p> computer</p>
+        <p id="comp-score">0</p></div>
+  </div>
+  <div class="massage-contener">
+    <p id="msg">play your move </p>
+  </div>
+  
+<script src="app.js"></script>
+</body>
+</html>
